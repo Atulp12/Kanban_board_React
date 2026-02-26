@@ -1,0 +1,28 @@
+.main-div {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  padding: 30px 20px;
+}
+
+.board-div {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  overflow: visible;
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .board-div {
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  .column-board {
+    width: 100%;
+    min-width: 100%;
+  }
+}
